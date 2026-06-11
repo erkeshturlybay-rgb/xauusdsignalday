@@ -6,6 +6,7 @@
 <title>XAUUSD SIGNAL DAY</title>
 
 <style>
+
 *{
 margin:0;
 padding:0;
@@ -14,16 +15,51 @@ font-family:Arial,sans-serif;
 }
 
 body{
-background:#0b0b0b;
+background:
+linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+url('https://images.unsplash.com/photo-1610375461246-83df859d849d?q=80&w=1800');
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
 color:white;
 }
 
-header{
+.menu-btn{
+position:fixed;
+top:20px;
+left:20px;
+font-size:40px;
+color:gold;
+cursor:pointer;
+z-index:1000;
+}
+
+.menu{
+position:fixed;
+left:-260px;
+top:0;
+width:250px;
+height:100%;
+background:#111;
+padding-top:60px;
+transition:.4s;
+z-index:999;
+}
+
+.menu a{
+display:block;
+padding:20px;
+color:white;
+text-decoration:none;
+font-size:20px;
+}
+
+.menu a:hover{
+background:#222;
+}
+
+.hero{
 height:100vh;
-background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
-url('https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200');
-background-size:cover;
-background-position:center;
 display:flex;
 flex-direction:column;
 justify-content:center;
@@ -32,26 +68,47 @@ text-align:center;
 padding:20px;
 }
 
-header h1{
-font-size:60px;
-color:gold;
-margin-bottom:15px;
+.hero h1{
+font-size:80px;
+color:#FFD700;
+text-shadow:0 0 25px gold;
 }
 
-header p{
-font-size:22px;
-max-width:700px;
+.hero p{
+font-size:24px;
+margin-top:15px;
 }
 
-.btn{
-margin-top:25px;
-padding:15px 35px;
+.telegram-btn{
+display:inline-block;
+margin-top:30px;
+padding:18px 40px;
 background:gold;
 color:black;
-text-decoration:none;
-font-size:20px;
 font-weight:bold;
-border-radius:10px;
+text-decoration:none;
+border-radius:12px;
+}
+.cards{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.card{
+width:280px;
+padding:25px;
+border-radius:20px;
+background:rgba(255,215,0,.08);
+border:2px solid gold;
+backdrop-filter:blur(8px);
+box-shadow:0 0 20px rgba(255,215,0,.25);
+}
+
+.card h3{
+color:gold;
+margin-bottom:10px;
 }
 
 .section{
@@ -60,94 +117,124 @@ text-align:center;
 }
 
 .section h2{
+font-size:45px;
 color:gold;
-margin-bottom:30px;
-font-size:40px;
+margin-bottom:35px;
 }
 
-.cards{
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+width:65px;
+height:65px;
+background:#25D366;
+border-radius:50%;
 display:flex;
-flex-wrap:wrap;
+align-items:center;
 justify-content:center;
-gap:20px;
+font-size:30px;
+text-decoration:none;
+color:white;
 }
 
-.card{
-background:#161616;
-padding:25px;
-width:300px;
-border-radius:15px;
-border:1px solid gold;
-}
-
-.card h3{
-color:gold;
-margin-bottom:10px;
-}
-
-footer{
-background:#111;
-padding:25px;
-text-align:center;
-color:#999;
-}
 </style>
 </head>
 
 <body>
 
-<header>
+<div class="menu-btn" onclick="openMenu()">☰</div>
+
+<div class="menu" id="menu">
+<a href="#" onclick="closeMenu()">❌ Жабу</a>
+<a href="#home">🏠 Басты бет</a>
+<a href="#stats">📊 Статистика</a>
+<a href="#vip">💎 VIP</a>
+<a href="https://t.me/xauusdsignalday">📢 Telegram</a>
+</div>
+
+<section class="hero" id="home">
+
 <h1>XAUUSD SIGNAL DAY</h1>
+
 <p>
-Авторлық стратегия • XAUUSD Аналитика • Нарық талдауы • Trading Community
+🥇 Gold Trading Community<br>
+📈 XAUUSD Аналитика<br>
+🔥 1500+ Қатысушы
 </p>
 
-<a href="https://t.me/xauusdsignalday" class="btn">
-Каналға Қосылу
+<a class="telegram-btn"
+href="https://t.me/xauusdsignalday">
+КАНАЛҒА ҚОСЫЛУ
 </a>
-</header>
 
-<section class="section">
-<h2>Біздің Артықшылықтар</h2>
+</section>
+<section class="section" id="stats">
+
+<h2>📊 Статистика</h2>
 
 <div class="cards">
 
 <div class="card">
-<h3>XAUUSD Анализ</h3>
-<p>Алтын нарығын күнделікті бақылау және талдау.</p>
+<h3>1500+</h3>
+<p>Қатысушы</p>
 </div>
 
 <div class="card">
-<h3>Сигналдар</h3>
-<p>Нарықтағы маңызды аймақтар мен идеялар.</p>
+<h3>24/7</h3>
+<p>Контент</p>
 </div>
 
 <div class="card">
-<h3>Білім</h3>
-<p>Трейдинг бойынша тәжірибе және пайдалы ақпарат.</p>
+<h3>XAUUSD</h3>
+<p>Негізгі бағыт</p>
 </div>
 
 </div>
+
 </section>
 
-<section class="section">
-<h2>Telegram Канал</h2>
+<section class="section" id="vip">
 
-<p style="font-size:22px;">
-Күнделікті XAUUSD контенті мен талдаулар.
-</p>
+<h2>💎 VIP Артықшылықтары</h2>
 
-<br>
+<div class="cards">
 
-<a href="https://t.me/xauusdsignalday" class="btn">
-Telegram Ашy
+<div class="card">
+<h3>VIP Анализ</h3>
+<p>Күнделікті нарық талдауы</p>
+</div>
+
+<div class="card">
+<h3>Маңызды Деңгейлер</h3>
+<p>Кіру және шығу аймақтары</p>
+</div>
+
+<div class="card">
+<h3>Қауымдастық</h3>
+<p>Белсенді трейдерлер</p>
+</div>
+
+</div>
+
+</section>
+
+<a class="whatsapp"
+href="https://wa.me/77779934576">
+📞
 </a>
 
-</section>
+<script>
 
-<footer>
-© 2026 XAUUSD SIGNAL DAY
-</footer>
+function openMenu(){
+document.getElementById("menu").style.left="0";
+}
+
+function closeMenu(){
+document.getElementById("menu").style.left="-260px";
+}
+
+</script>
 
 </body>
 </html>
